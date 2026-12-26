@@ -1,14 +1,4 @@
-# AlmaBetter E-Commerce API — VS Code Starter Project
-
-This is the same **customer → order → order items → product** workflow introduced in the Google Colab API lesson, organized as a simple Python project.
-
-## Download and open
-
-1. Extract the downloaded ZIP file.
-2. Open **VS Code → File → Open Folder** and choose `AlmaBetter_Ecommerce_API_VSCode`.
-3. Install VS Code's **Python** extension from Microsoft.
-4. Install Python 3 if needed: https://www.python.org/downloads/
-5. Open **Terminal → New Terminal** in VS Code.
+# E-Commerce API Project
 
 ## Create a virtual environment
 
@@ -84,6 +74,3 @@ Change `customers` to `orders`, `order_items` or `products`. The live API must b
 - **API connection refused / timed out:** verify the internet connection and check whether the company API is running and accessible.
 - **Missing expected columns:** the live API schema may have changed; review the returned DataFrame columns.
 
-## Instructor note
-
-The project's endpoint and field names are based on the shared instructor reference notebook. The API could not be reached from the packaging environment, so the full live-data flow should be run once on the instructor's computer before distributing the lesson.
